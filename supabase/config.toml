@@ -1,0 +1,13 @@
+project_id = "suxyfycavyfpanwttzoy"
+
+[functions.quotes]
+verify_jwt = false
+
+[functions.maintenance-margin]
+verify_jwt = false
+
+[functions.portfolio]
+verify_jwt = false
+
+[functions.portfolio-session]
+verify_jwt = false
